@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 1</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .button {
+            background-color: #1e90ff;
+            border: none;
+            padding: 12px 25px;
+            margin: 10px;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #63b3ed;
+        }
+    </style>
+</head>
+<body>
+    <h1>hoii flo well hehe wanna go ahead and see what I want to say ?</h1>
+    <div>
+        <button class="button" id="yesBtn">Yes</button>
+        <button class="button" id="noBtn">No</button>
+    </div>
+
+    <script>
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+
+        yesBtn.addEventListener('click', () => {
+            // Go to next page (you can replace 'page2.html' with your actual next page)
+            window.location.href = 'page2.html';
+        });
+
+        noBtn.addEventListener('click', () => {
+            alert('haizz okie 👌');
+        });
+    </script>
+</body>
+</html>

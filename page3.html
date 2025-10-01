@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 3</title>
+  <style>
+    /* Background stars */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background: black;
+      color: white;
+      overflow: hidden;
+    }
+
+    .stars {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      background: black;
+      overflow: hidden;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      animation: fall 10s linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(110vh);
+        opacity: 0;
+      }
+    }
+
+    /* Letter container */
+    .letter {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 1.6;
+      font-size: 18px;
+      overflow-y: auto;
+      max-height: 80vh;
+      background-color: rgba(0, 0, 0, 0.6);
+      border-radius: 10px;
+    }
+
+    .next-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .next-btn:hover {
+      background-color: #63b3ed;
+    }
+  </style>
+</head>
+<body>
+  <!-- Stars Background -->
+  <div class="stars" id="stars"></div>
+
+  <!-- Letter Content -->
+  <div class="letter">
+    <p>Well it's been a long time it's been days I am asking Myself a lot should I wish you on your bday or not....Haizz well someone told me when you can't decide what you want just toss the coin. And I did well head was that I will and tail was that I will not . Then I flipped the coin and before I could see what comes I already had a answer that I should well don't know why.</p>
+
+    <p>Haizz well I talked to you for more than a year , not goona lie only one who stayed for that long well though most of things I told you the stories and stuff was a lie but the happiness I get while telling you something weird wasn't. I still remember I wake up whole night just thinking what stories I should tell you tomorrow haizz.</p>
+
+    <p>Well today I think about you I am sitting in the tree house I once made on the top of the mountain the moon is so good. Well I want to say something that I always goona be grateful to you. I still remember the night I was holding a knife and almost died but somehow decided to message you haizzz.</p>
+
+    <p>Well also I want to confess something I was never in love with you. I am sorry I make you uncomfortable a lot of times but it was my first time that someone was listing to me the actual human was interested in what I say. Intrested in listing to my weird logic and facts. Well made me feel like I been loved too and got kinda obsessed with it haizz sorry but yeah I am becoming better now. I am staying away from humans won't distrub them anymore. Now I distrub nature a lot.</p>
+
+    <p>Well I just want to say that boss you are the great, kind, a very good looking human I would have ever seen and I will always goona be thanking God that I got opportunity to talk to you, get to know you, get know about whatever you do and things, get to know the side of you that rarely other people able to see. Always goona be thankful to you.</p>
+
+    <p>Well in the end I don't have anything to say but boss if you ever like ever felt lonely or sad or anything and you had nobody just text me without thinking twice.</p>
+
+    <p>Well that's all have a happiest birthday boss may you get everything you once dreamed of that all I can say.</p>
+
+    <p>Goodbye boss, <br> From - Kash.</p>
+  </div>
+
+  <button class="next-btn" onclick="window.location.href='page4.html'">Next</button>
+
+  <script>
+    // Generate random stars
+    const starsContainer = document.getElementById('stars');
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.left = Math.random() * 100 + 'vw';
+      star.style.top = Math.random() * -100 + 'vh';
+      star.style.animationDuration = 5 + Math.random() * 5 + 's';
+      starsContainer.appendChild(star);
+    }
+  </script>
+</body>
+</html>

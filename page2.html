@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 2</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-weight: bold;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .button {
+            background-color: #1e90ff;
+            border: none;
+            padding: 12px 25px;
+            margin: 10px;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #63b3ed;
+        }
+    </style>
+</head>
+<body>
+    <h1>Well whatever I wrote I wrote it at night so don't take it seriously at all also bruhh hehe sorry in advance.</h1>
+    <div>
+        <button class="button" id="yesBtn">Yes</button>
+        <button class="button" id="noBtn">No</button>
+    </div>
+
+    <script>
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+
+        yesBtn.addEventListener('click', () => {
+            // Go to next page (Page 3)
+            window.location.href = 'page3.html';
+        });
+
+        noBtn.addEventListener('click', () => {
+            alert('haizz ok ok');
+        });
+    </script>
+</body>
+</html>
